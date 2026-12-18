@@ -1,5 +1,5 @@
 /* Service Worker for 나만의 영어 문법 문제은행 PWA */
-const CACHE_NAME = "grammar-bank-pwa-v3";
+const CACHE_NAME = "grammar-bank-pwa-v4";
 const APP_SHELL = [
   "./",
   "./index.html",

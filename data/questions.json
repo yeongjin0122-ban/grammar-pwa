@@ -31,15 +31,15 @@
     "id": "workbook_ch4_12",
     "source": "문법 핵심교재 Ch.4 12번",
     "category": "가정법",
-    "question": "다음 빈칸에 들어갈 말로 가장 적절한 것은? (※ 정답 미입력 샘플 — 앱 안에서 직접 정답·해설 등록 테스트용)\nHad the committee ________ the budget proposal earlier, the new reading room would have opened last month.",
+    "question": "다음 빈칸에 들어갈 말로 가장 적절한 것은?\nHad the committee ________ the budget proposal earlier, the new reading room would have opened last month.",
     "choices": [
       "① approved",
       "② approve",
       "③ been approved",
       "④ approving"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "가정법 과거완료 도치(If the committee had approved → Had the committee approved) 구문입니다. 위원회가 예산안을 승인하는 능동 관계이므로 ① approved가 옳습니다."
   },
   {
     "id": "simson_u01_01",
@@ -50,8 +50,8 @@
       "① risen",
       "② raised"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "rise(오르다)는 목적어가 없는 자동사, raise(올리다)는 목적어가 필요한 타동사입니다. 뒤에 목적어가 없으므로 자동사의 과거분사 ① risen이 옳습니다."
   },
   {
     "id": "simson_u01_02",
@@ -62,8 +62,8 @@
       "① married",
       "② married with"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "marry는 '~와 결혼하다' 뜻의 타동사로 전치사 with 없이 바로 목적어를 취합니다. 따라서 ① married가 옳습니다."
   },
   {
     "id": "simson_u01_03",
@@ -74,8 +74,8 @@
       "① said",
       "② told"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "tell은 4형식(tell + 간접목적어 + that절)이 가능하지만, say는 3형식 동사로 사람 목적어를 바로 취할 수 없습니다(say to Mary). 따라서 ② told가 옳습니다."
   },
   {
     "id": "simson_u01_04",
@@ -86,8 +86,8 @@
       "① discuss",
       "② discuss about"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "discuss(~에 대해 토론하다)는 타동사로 전치사 about을 쓰지 않습니다. 따라서 ① discuss가 옳습니다."
   },
   {
     "id": "simson_u01_05",
@@ -98,8 +98,8 @@
       "① consists",
       "② consists of"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "consist는 자동사이므로 '~로 구성되다'라는 의미로 쓸 때 반드시 전치사 of와 함께 consist of 형태로 씁니다. 따라서 ② consists of가 옳습니다."
   },
   {
     "id": "simson_u01_06",
@@ -110,8 +110,8 @@
       "① strange",
       "② strangely"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "감각동사 sound는 2형식 동사로 주격보어 자리에 부사가 아닌 형용사를 취합니다. 따라서 ① strange가 옳습니다."
   },
   {
     "id": "simson_u01_07",
@@ -122,8 +122,8 @@
       "① distracted",
       "② be distracted"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "사역동사 let은 목적어와 목적격보어가 수동 관계일 때 과거분사 단독이 아니라 반드시 'be + p.p.' 형태를 씁니다. 따라서 ② be distracted가 옳습니다."
   },
   {
     "id": "simson_u01_08",
@@ -134,8 +134,8 @@
       "① allow",
       "② let"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "목적격보어로 to부정사(to have)를 취하는 5형식 동사는 allow입니다. 사역동사 let은 목적격보어로 동사원형을 취합니다."
   },
   {
     "id": "simson_u01_09",
@@ -146,8 +146,8 @@
       "① different",
       "② differently"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "5형식 동사 find(O가 OC임을 알게 되다)의 목적격보어 자리에는 부사가 아니라 형용사 ① different가 와야 합니다."
   },
   {
     "id": "simson_u01_10",
@@ -158,8 +158,8 @@
       "① sit",
       "② seat"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "sit(앉다)은 자동사, seat(앉히다)는 타동사입니다. 뒤에 목적어가 없으므로 자동사 ① sit이 옳습니다."
   },
   {
     "id": "simson_u01_11",
@@ -170,8 +170,8 @@
       "① express",
       "② to express"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "여기서 have는 사역동사가 아니라 '가지다'라는 뜻이며, the right를 수식하는 형용사적 용법의 to부정사(the right to V: ~할 권리)가 필요하므로 ② to express가 옳습니다."
   },
   {
     "id": "simson_u01_12",
@@ -182,8 +182,8 @@
       "① unpredictable",
       "② unpredictably"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "2형식 동사 become의 주격보어 자리에는 형용사 ① unpredictable이 와야 합니다."
   },
   {
     "id": "simson_u01_13",
@@ -194,8 +194,8 @@
       "① wash",
       "② to wash"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "사역동사 have + 목적어(my son) + 목적격보어(능동) 구조에서는 동사원형 ① wash를 씁니다."
   },
   {
     "id": "simson_u01_14",
@@ -206,8 +206,8 @@
       "① slip",
       "② to slip"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "cause + 목적어 + to부정사(5형식) 구문이므로 목적격보어로 ② to slip이 옳습니다."
   },
   {
     "id": "simson_u01_15",
@@ -218,8 +218,8 @@
       "① grateful",
       "② gratefully"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "5형식 make + 목적어(the musician) + 목적격보어 자리에는 부사가 아닌 형용사 ① grateful이 와야 합니다."
   },
   {
     "id": "simson_u01_16",
@@ -230,8 +230,8 @@
       "① explain",
       "② explain to"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "explain은 4형식으로 쓸 수 없는 3형식 동사입니다. 사람에게 설명할 때는 'explain to 사람 + 사물' 어순을 쓰므로 ② explain to가 옳습니다."
   },
   {
     "id": "simson_u01_17",
@@ -242,8 +242,8 @@
       "① intuitive",
       "② intuitively"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "2형식 동사 seem의 주격보어 자리에는 형용사 ① intuitive가 와야 합니다."
   },
   {
     "id": "simson_u01_18",
@@ -254,8 +254,8 @@
       "① to watch",
       "② from watching"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'deter + 목적어 + from -ing'(목적어가 ~하는 것을 막다) 구문이므로 ② from watching이 옳습니다."
   },
   {
     "id": "simson_u01_19",
@@ -266,8 +266,8 @@
       "① sends",
       "② to send"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'enable + 목적어 + to부정사'(목적어가 ~할 수 있게 하다) 구문이므로 ② to send가 옳습니다."
   },
   {
     "id": "simson_u01_20",
@@ -278,8 +278,8 @@
       "① resemble",
       "② resemble like"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "resemble(~을 닮다)은 타동사로 전치사 like/with를 쓰지 않습니다. 따라서 ① resemble이 옳습니다."
   },
   {
     "id": "simson_u01_21",
@@ -290,8 +290,8 @@
       "① convinced them",
       "② convinced to them"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'convince + 사람 + that절'(사람에게 ~을 확신시키다) 구문으로 전치사 to 없이 목적어를 바로 취합니다. 따라서 ① convinced them이 옳습니다."
   },
   {
     "id": "simson_u01_22",
@@ -304,8 +304,8 @@
       "③ crosses",
       "④ crossed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "지각동사 see가 수동태(was seen)로 바뀌면 목적격보어였던 동사원형은 반드시 to부정사(② to cross)로 바뀝니다."
   },
   {
     "id": "simson_u01_23",
@@ -318,8 +318,8 @@
       "③ done",
       "④ to be done"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "준사역동사 help는 목적격보어로 동사원형 또는 to부정사를 취합니다. 아내가 설거지를 하는 능동 관계이므로 ① do가 옳습니다."
   },
   {
     "id": "simson_u01_24",
@@ -332,8 +332,8 @@
       "③ from engaging",
       "④ into engaging"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "'prevent + 목적어 + from -ing'(목적어가 ~하는 것을 막다) 구문이므로 ③ from engaging이 옳습니다."
   },
   {
     "id": "simson_u01_25",
@@ -346,8 +346,8 @@
       "③ removed",
       "④ to be removed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "사역동사 have + 목적어(it = 연필심) + 목적격보어 자리에서 연필심이 '제거되는' 수동 관계이므로 과거분사 ③ removed가 옳습니다."
   },
   {
     "id": "simson_u02_01",
@@ -358,8 +358,8 @@
       "① is",
       "② are"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'One of + 복수명사'는 단수 주어(One)이므로 단수 동사 ① is가 옳습니다."
   },
   {
     "id": "simson_u02_02",
@@ -370,8 +370,8 @@
       "① is",
       "② are"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "관계대명사 what절(What makes her life healthy)이 주어일 때는 단수 취급하므로 ① is가 옳습니다."
   },
   {
     "id": "simson_u02_03",
@@ -382,8 +382,8 @@
       "① is",
       "② are"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주어가 복수 대명사 Those(~하는 사람들)이므로 복수 동사 ② are가 옳습니다."
   },
   {
     "id": "simson_u02_04",
@@ -394,8 +394,8 @@
       "① is",
       "② are"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "핵심 주어가 단수 명사 A man이므로 단수 동사 ① is가 옳습니다."
   },
   {
     "id": "simson_u02_05",
@@ -406,8 +406,8 @@
       "① was",
       "② were"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "There + V + S 구문에서 주어가 불가산 단수명사 much discussion이므로 단수 동사 ① was가 옳습니다."
   },
   {
     "id": "simson_u02_06",
@@ -418,8 +418,8 @@
       "① was",
       "② were"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "핵심 주어가 복수 명사 The computers이므로 복수 동사 ② were가 옳습니다."
   },
   {
     "id": "simson_u02_07",
@@ -430,8 +430,8 @@
       "① doesn't",
       "② don't"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'부분표현(Most) of + 명사'는 of 뒤의 명사에 수를 일치시킵니다. the employees가 복수이므로 ② don't가 옳습니다."
   },
   {
     "id": "simson_u02_08",
@@ -442,8 +442,8 @@
       "① is",
       "② are"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "분수 표현 'A third of + 복수명사(my classmates)'는 복수 취급하므로 ② are가 옳습니다."
   },
   {
     "id": "simson_u02_09",
@@ -454,8 +454,8 @@
       "① lacks",
       "② lack"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "분수 표현 'Three fourths of + 단수명사(this area)'는 단수 취급하므로 ① lacks가 옳습니다."
   },
   {
     "id": "simson_u02_10",
@@ -466,8 +466,8 @@
       "① was",
       "② were"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'Some of + 복수명사(the animals)'는 복수 취급하므로 ② were가 옳습니다."
   },
   {
     "id": "simson_u02_11",
@@ -478,8 +478,8 @@
       "① is",
       "② are"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주격 관계대명사 who의 선행사가 복수 명사 people이므로 복수 동사 ② are가 옳습니다."
   },
   {
     "id": "simson_u02_12",
@@ -490,8 +490,8 @@
       "① A number",
       "② The number"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "동사가 복수(are)이므로 '많은 ~'을 뜻하며 복수 취급하는 ① A number(of)가 옳습니다. (The number of는 단수 취급)"
   },
   {
     "id": "simson_u02_13",
@@ -502,8 +502,8 @@
       "① remains",
       "② remain"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'The number of + 복수명사'는 '~의 수'를 뜻하며 단수 취급하므로 단수 동사 ① remains가 옳습니다."
   },
   {
     "id": "simson_u02_14",
@@ -514,8 +514,8 @@
       "① was",
       "② were"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "that절의 핵심 주어가 단수 명사 a combination이므로 단수 동사 ① was가 옳습니다."
   },
   {
     "id": "simson_u02_15",
@@ -526,8 +526,8 @@
       "① is",
       "② are"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "삽입된 관계절을 제외하면 주어가 불가산 단수명사 Fish oil이므로 단수 동사 ① is가 옳습니다."
   },
   {
     "id": "simson_u02_16",
@@ -540,8 +540,8 @@
       "③ has",
       "④ have"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "'Either of + 복수명사'는 단수 취급하며, 문장에 정동사가 필요하므로 단수 동사 ③ has가 옳습니다."
   },
   {
     "id": "simson_u02_17",
@@ -554,8 +554,8 @@
       "③ tends",
       "④ tend"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "'A and B'(곱슬머리 아기와 생머리 아기)가 주어이므로 복수 정동사 ④ tend가 옳습니다."
   },
   {
     "id": "simson_u02_18",
@@ -568,8 +568,8 @@
       "③ has gained",
       "④ have gained"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "'Both A and B'는 항상 복수 취급하며 문장의 정동사가 필요하므로 ④ have gained가 옳습니다."
   },
   {
     "id": "simson_u02_19",
@@ -582,8 +582,8 @@
       "③ is",
       "④ are"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "'B as well as A'는 앞의 B(The students)에 수를 일치시키므로 복수 동사 ④ are가 옳습니다."
   },
   {
     "id": "simson_u02_20",
@@ -596,8 +596,8 @@
       "③ the amount of",
       "④ one of"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "뒤에 불가산명사 sugar가 오고 단수 동사(does not vary)가 이어지므로 불가산명사의 양을 나타내는 ③ the amount of가 옳습니다."
   },
   {
     "id": "simson_u03_01",
@@ -608,8 +608,8 @@
       "① disappointing",
       "② disappointed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주어 I가 실망감을 느낀(수동) 것이므로 감정분사의 과거분사 ② disappointed가 옳습니다."
   },
   {
     "id": "simson_u03_02",
@@ -620,8 +620,8 @@
       "① checks",
       "② is checked"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "혈액검사가 고혈압을 '검사한다'(뒤에 목적어 high blood pressure 존재)는 능동 관계이므로 ① checks가 옳습니다."
   },
   {
     "id": "simson_u03_03",
@@ -632,8 +632,8 @@
       "① exhausting",
       "② exhausted"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주어 They가 지침을 느낀(수동) 상태이므로 과거분사 ② exhausted가 옳습니다."
   },
   {
     "id": "simson_u03_04",
@@ -644,8 +644,8 @@
       "① boring",
       "② bored"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "이야기가 청중을 지루하게 만드는(능동) 것이므로 현재분사 ① boring이 옳습니다."
   },
   {
     "id": "simson_u03_05",
@@ -656,8 +656,8 @@
       "① confusing",
       "② confused"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "그의 설명이 혼란을 유발하는(능동) 것이므로 현재분사 ① confusing이 옳습니다."
   },
   {
     "id": "simson_u03_06",
@@ -668,8 +668,8 @@
       "① expect",
       "② are expected"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "수치(the numbers)가 더 가파른 하락을 보일 것으로 '예상된다'(be expected to V)는 수동 의미이므로 ② are expected가 옳습니다."
   },
   {
     "id": "simson_u03_07",
@@ -680,8 +680,8 @@
       "① exciting",
       "② excited"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "파티가 즐거움·흥분을 주는(능동) 것이므로 현재분사 ① exciting이 옳습니다."
   },
   {
     "id": "simson_u03_08",
@@ -692,8 +692,8 @@
       "① have occurred",
       "② have been occurred"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "occur(발생하다)는 자동사이므로 수동태(be occurred)로 쓸 수 없습니다. 따라서 ① have occurred가 옳습니다."
   },
   {
     "id": "simson_u03_09",
@@ -704,8 +704,8 @@
       "① performed",
       "② was performed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "교향곡이 '연주되었다'는 수동 관계이며 뒤에 목적어가 없으므로 ② was performed가 옳습니다."
   },
   {
     "id": "simson_u03_10",
@@ -716,8 +716,8 @@
       "① created",
       "② was created"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "인쇄기가 구텐베르크에 의해 '만들어졌다'는 수동 관계이므로 ② was created가 옳습니다."
   },
   {
     "id": "simson_u03_11",
@@ -728,8 +728,8 @@
       "① was watching",
       "② was being watched"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "경기가 대형 화면으로 '시청되고 있었다'는 수동 진행 의미이므로 ② was being watched가 옳습니다."
   },
   {
     "id": "simson_u03_12",
@@ -740,8 +740,8 @@
       "① checked",
       "② was checked"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "그의 혈압이 '측정되었다'는 수동 관계이며 목적어가 없으므로 ② was checked가 옳습니다."
   },
   {
     "id": "simson_u03_13",
@@ -752,8 +752,8 @@
       "① asked",
       "② was asked"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "비서가 나(me)에게 기다려 달라고 '요청했다'는 능동 관계(뒤에 목적어 me 존재)이므로 ① asked가 옳습니다."
   },
   {
     "id": "simson_u03_14",
@@ -764,8 +764,8 @@
       "① are televising",
       "② are being televised"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "월드컵 경기가 전 세계에 '방송되고 있다'는 수동 진행 의미이므로 ② are being televised가 옳습니다."
   },
   {
     "id": "simson_u03_15",
@@ -776,8 +776,8 @@
       "① wins",
       "② is won"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "it(the game)은 '이겨지는(승리되는)' 수동 대상이므로 ② is won이 옳습니다."
   },
   {
     "id": "simson_u03_16",
@@ -788,8 +788,8 @@
       "① has not approved",
       "② has not been approved"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "대출 신청서가 '승인되지 않았다'는 수동 관계이므로 ② has not been approved가 옳습니다."
   },
   {
     "id": "simson_u03_17",
@@ -802,8 +802,8 @@
       "③ were seated - began",
       "④ were seated - was begun"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "seat는 '앉히다'라는 타동사이므로 학생들이 자리에 앉다 = were seated(수동), 교수가 강의(목적어)를 시작하다 = began(능동)이므로 ③이 옳습니다."
   },
   {
     "id": "simson_u03_18",
@@ -814,8 +814,8 @@
       "① has raised",
       "② has been raised"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤에 목적어(the problem)가 있으므로 능동태 ① has raised('문제를 제기했다')가 옳습니다."
   },
   {
     "id": "simson_u03_19",
@@ -826,8 +826,8 @@
       "① to avoid",
       "② to be avoided"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤에 목적어(an accident)가 있으므로 사고를 피하기 위해(능동)라는 뜻의 ① to avoid가 옳습니다."
   },
   {
     "id": "simson_u03_20",
@@ -838,8 +838,8 @@
       "① deprive of",
       "② be deprived of"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'deprive A of B'(A에게서 B를 박탈하다)의 수동태 'be deprived of B'(B를 박탈당하다)가 필요하므로 ② be deprived of가 옳습니다."
   },
   {
     "id": "simson_u03_21",
@@ -850,8 +850,8 @@
       "① believed",
       "② were believed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤에 목적어인 that절이 이어지므로 과학자들이 '~라고 믿었다'(능동)인 ① believed가 옳습니다."
   },
   {
     "id": "simson_u03_22",
@@ -864,8 +864,8 @@
       "③ be considering",
       "④ have considered"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "그림이 진품으로 '여겨질 수 없었다'(be considered + 보어)는 수동 의미이므로 ② be considered가 옳습니다."
   },
   {
     "id": "simson_u03_23",
@@ -878,8 +878,8 @@
       "③ be thought of",
       "④ be thought of as"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "'think of A as B'(A를 B로 여기다)의 수동태 'be thought of as B'가 되어야 하므로 전치사 of와 as를 모두 유지한 ④ be thought of as가 옳습니다."
   },
   {
     "id": "simson_u03_24",
@@ -892,8 +892,8 @@
       "③ be reminded",
       "④ be reminded of"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "'remind A of B'(A에게 B를 상기시키다)의 수동태 'be reminded of B'(B가 떠오르다)가 필요하므로 ④ be reminded of가 옳습니다."
   },
   {
     "id": "simson_u03_25",
@@ -906,8 +906,8 @@
       "③ score",
       "④ to score"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "조동사 must 뒤에는 동사원형이 오며 뒤에 목적어(at least 120 credits)가 있으므로 능동 동사원형 ③ score가 옳습니다."
   },
   {
     "id": "simson_u03_26",
@@ -920,8 +920,8 @@
       "③ purchases",
       "④ has purchased"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "선행사 the ticket이 온라인으로 '구매되었다'(수동)는 의미이며 관계절의 동사가 필요하므로 ① was purchased가 옳습니다."
   },
   {
     "id": "simson_u03_27",
@@ -934,8 +934,8 @@
       "③ being run",
       "④ being run over"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "전치사 from 뒤에 동명사가 와야 하고, 아이가 차에 '치일 뻔한'(run over의 수동) 상황이며 구동사의 부사 over를 빠뜨릴 수 없으므로 ④ being run over가 옳습니다."
   },
   {
     "id": "simson_u03_28",
@@ -948,8 +948,8 @@
       "③ will be given",
       "④ will have given"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "복수 주어(Experienced applicants)가 다음 주(next week) 면접 우선권을 '부여받을 것이다'(수동)라는 의미이므로 ③ will be given이 옳습니다."
   },
   {
     "id": "simson_u03_29",
@@ -962,8 +962,8 @@
       "③ be looked by",
       "④ be looked at"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "구동사 look at의 수동태는 전치사 at을 유지한 ④ be looked at이 옳습니다."
   },
   {
     "id": "simson_u03_30",
@@ -976,8 +976,8 @@
       "③ has named",
       "④ was named"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "지난해(last year) 올림픽 위원회에 의해 올해의 선수로 '선정되었다'(과거 수동)는 의미이므로 ④ was named가 옳습니다."
   },
   {
     "id": "simson_u04_01",
@@ -988,8 +988,8 @@
       "① arrived",
       "② has arrived"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "명백한 과거 부사구 'three days ago'는 현재완료와 함께 쓸 수 없으므로 단순과거 ① arrived가 옳습니다."
   },
   {
     "id": "simson_u04_02",
@@ -1000,8 +1000,8 @@
       "① have known",
       "② had known"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "과거 시점(until I was seven)까지의 계속을 나타내므로 현재완료가 아닌 과거완료 ② had known이 옳습니다."
   },
   {
     "id": "simson_u04_03",
@@ -1012,8 +1012,8 @@
       "① comes",
       "② will come"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "if절이 know의 목적어 역할을 하는 명사절('~인지 아닌지')이므로 미래 시점(next week)에는 미래시제 ② will come을 씁니다."
   },
   {
     "id": "simson_u04_04",
@@ -1024,8 +1024,8 @@
       "① is",
       "② will be"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "시간 부사절(When ~)에서는 미래의 일이라도 현재시제가 미래를 대신하므로 ① is가 옳습니다."
   },
   {
     "id": "simson_u04_05",
@@ -1036,8 +1036,8 @@
       "① is",
       "② will be"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "조건 부사절(If ~)에서는 미래의 일이라도 현재시제가 미래를 대신하므로 ① is가 옳습니다."
   },
   {
     "id": "simson_u04_06",
@@ -1048,8 +1048,8 @@
       "① broke",
       "② had broken"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "역사적 사실(1914년 제1차 세계대전 발발)은 시제 일치 예외로 항상 단순과거 ① broke를 씁니다."
   },
   {
     "id": "simson_u04_07",
@@ -1060,8 +1060,8 @@
       "① have finished",
       "② had finished"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "과거 시점(the meeting started)보다 이전에 완료된 동작이므로 과거완료 ② had finished가 옳습니다."
   },
   {
     "id": "simson_u04_08",
@@ -1072,8 +1072,8 @@
       "① receive",
       "② will receive"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "시간 부사절(as soon as ~)에서는 미래의 일도 현재시제로 쓰므로 ① receive가 옳습니다."
   },
   {
     "id": "simson_u04_09",
@@ -1084,8 +1084,8 @@
       "① have waited",
       "② had waited"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "어제 그녀가 도착한 시점(arrived yesterday) 이전부터 계속 기다려 왔으므로 과거완료 ② had waited가 옳습니다."
   },
   {
     "id": "simson_u04_10",
@@ -1096,8 +1096,8 @@
       "① are announced",
       "② will be announced"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "when절이 ask의 직접목적어(명사절: 언제 발표될지)이므로 미래시제 ② will be announced가 옳습니다."
   },
   {
     "id": "simson_u04_11",
@@ -1108,8 +1108,8 @@
       "① has bought",
       "② had bought"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "지갑을 잃어버린 과거 시점(lost)보다 이전에 여자친구가 사 준 것이므로 과거완료 ② had bought가 옳습니다."
   },
   {
     "id": "simson_u04_12",
@@ -1120,8 +1120,8 @@
       "① comes",
       "② will come"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "시간 부사절(when the tide ~)에서는 미래의 일이라도 현재시제 ① comes를 씁니다."
   },
   {
     "id": "simson_u04_13",
@@ -1132,8 +1132,8 @@
       "① comes",
       "② will come"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "시간 부사절(By the time ~)에서는 미래의 일이라도 현재시제 ① comes를 씁니다."
   },
   {
     "id": "simson_u04_14",
@@ -1144,8 +1144,8 @@
       "① were",
       "② have been"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "명백한 과거 시점 'in 2006'과 주절 과거(noticed)에 맞추어 과거진행 ① were가 옳습니다."
   },
   {
     "id": "simson_u04_15",
@@ -1156,8 +1156,8 @@
       "① were",
       "② have been"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "명백한 과거 시점 'in 1991'이 있으므로 현재완료가 아닌 단순과거 ① were가 옳습니다."
   },
   {
     "id": "simson_u04_16",
@@ -1170,8 +1170,8 @@
       "③ she had entered",
       "④ had she entered"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "'Hardly + had + S + p.p. + when + S + 과거동사'(~하자마자 ...했다) 부정어 도치 구문이므로 ④ had she entered가 옳습니다."
   },
   {
     "id": "simson_u04_17",
@@ -1184,8 +1184,8 @@
       "③ has been",
       "④ had been"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "과학적·불변의 진리(빛이 우주에서 가장 빠르다)는 주절이 과거라도 현재시제 ① is를 씁니다."
   },
   {
     "id": "simson_u04_18",
@@ -1198,8 +1198,8 @@
       "③ have lost",
       "④ will have lost"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "'Since + 과거 시점'(20세기 중반 이래로 지금까지)이 있으므로 현재완료 ③ have lost가 옳습니다."
   },
   {
     "id": "simson_u04_19",
@@ -1212,8 +1212,8 @@
       "③ will finish",
       "④ finishes"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "시간 부사절(By the time ~)에서는 현재시제가 미래를 대신하며, 주어가 3인칭 단수(she)이므로 ④ finishes가 옳습니다."
   },
   {
     "id": "simson_u05_01",
@@ -1224,8 +1224,8 @@
       "① has",
       "② had"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주절이 'would + 동사원형'(would help)이므로 가정법 과거 조건절의 과거동사 ② had가 옳습니다."
   },
   {
     "id": "simson_u05_02",
@@ -1236,8 +1236,8 @@
       "① comes",
       "② came"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "주절이 직설법 미래(will go)이므로 조건절에도 현재시제 ① comes가 옳습니다."
   },
   {
     "id": "simson_u05_03",
@@ -1248,8 +1248,8 @@
       "① didn't take",
       "② hadn't taken"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주절이 'might have p.p.'(might have been)이므로 가정법 과거완료 조건절인 ② hadn't taken이 옳습니다."
   },
   {
     "id": "simson_u05_04",
@@ -1260,8 +1260,8 @@
       "① studied",
       "② had studied"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "과거 시점(when I was a college student)에 대한 유감이므로 'I wish 가정법 과거완료'인 ② had studied가 옳습니다."
   },
   {
     "id": "simson_u05_05",
@@ -1272,8 +1272,8 @@
       "① didn't go",
       "② hadn't gone"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주절이 'would have missed'이므로 가정법 과거완료 조건절 ② hadn't gone이 옳습니다."
   },
   {
     "id": "simson_u05_06",
@@ -1284,8 +1284,8 @@
       "① am",
       "② were"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "현재(is so confusing) 사실에 반대되는 소망이므로 'I wish 가정법 과거' ② were가 옳습니다."
   },
   {
     "id": "simson_u05_07",
@@ -1296,8 +1296,8 @@
       "① would be",
       "② would have been"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "과거 조건(If Olivia had helped then) + 현재 결과(now)의 혼합가정법이므로 주절은 'would + 동사원형'인 ① would be가 옳습니다."
   },
   {
     "id": "simson_u05_08",
@@ -1308,8 +1308,8 @@
       "① wouldn't stay",
       "② wouldn't have stayed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'Were it not for ~'(~가 없다면 = 가정법 과거)이므로 주절은 'would(n't) + 동사원형'인 ① wouldn't stay가 옳습니다."
   },
   {
     "id": "simson_u05_09",
@@ -1320,8 +1320,8 @@
       "① will feel",
       "② would feel"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'Were + S + to V'(가정법 미래 도치)의 주절에는 조동사 과거형 + 동사원형 ② would feel이 옳습니다."
   },
   {
     "id": "simson_u05_10",
@@ -1332,8 +1332,8 @@
       "① Did I realize",
       "② Had I realized"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주절이 'would have stopped'(가정법 과거완료)이므로 If 생략 도치인 ② Had I realized가 옳습니다."
   },
   {
     "id": "simson_u05_11",
@@ -1344,8 +1344,8 @@
       "① has studied",
       "② had studied"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "과거 사실(in high school) 가정 + 현재 결과(would be ~ now)의 혼합가정법이므로 조건절은 ② had studied가 옳습니다."
   },
   {
     "id": "simson_u05_12",
@@ -1356,8 +1356,8 @@
       "① were",
       "② had been"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "과거 시점(when I was young) 가정 + 현재 결과(would be ~ now)의 혼합가정법이므로 조건절은 ② had been이 옳습니다."
   },
   {
     "id": "simson_u05_13",
@@ -1368,8 +1368,8 @@
       "① address",
       "② addressed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'It is (high) time that + S + 과거동사'(~해야 할 때이다) 구문이므로 ② addressed가 옳습니다."
   },
   {
     "id": "simson_u05_14",
@@ -1382,8 +1382,8 @@
       "③ hadn't crashed - were",
       "④ hadn't crashed - would be"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "과거에 와이파이가 끊기지 않았다면(hadn't crashed) 지금쯤 영상통화를 하고 있을 텐데(would be ~ by now)라는 혼합가정법이므로 ④가 옳습니다."
   },
   {
     "id": "simson_u05_15",
@@ -1394,8 +1394,8 @@
       "① uses",
       "② used"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주절이 'would be ~ reduced'(가정법 과거)이므로 조건절은 과거동사 ② used가 옳습니다."
   },
   {
     "id": "simson_u05_16",
@@ -1406,8 +1406,8 @@
       "① have had",
       "② had had"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주절이 'would have been'(가정법 과거완료)이므로 조건절은 과거완료 ② had had가 옳습니다."
   },
   {
     "id": "simson_u05_17",
@@ -1418,8 +1418,8 @@
       "① should be held",
       "② should have been held"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "조건절이 가정법 과거완료(If the weather had been nicer)이므로 주절도 '조동사 과거 + have p.p.'인 ② should have been held가 옳습니다."
   },
   {
     "id": "simson_u05_18",
@@ -1432,8 +1432,8 @@
       "③ could ask",
       "④ could have asked"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "어제(yesterday) 일에 대한 후회이므로 'I wish + S + could have p.p.'인 ④ could have asked가 옳습니다."
   },
   {
     "id": "simson_u05_19",
@@ -1446,8 +1446,8 @@
       "③ might be played",
       "④ might have been played"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "조건절이 가정법 과거완료(if the typhoon had not been approaching)이므로 주절은 수동 가정법 과거완료 ④ might have been played가 옳습니다."
   },
   {
     "id": "simson_u05_20",
@@ -1460,8 +1460,8 @@
       "③ would have reached",
       "④ would have been reached"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "조건절이 가정법 과거완료(If you had turned ~ that day)이고 뒤에 목적어 Mars가 있으므로 능동 가정법 과거완료 ③ would have reached가 옳습니다."
   },
   {
     "id": "simson_u05_21",
@@ -1474,8 +1474,8 @@
       "③ will come",
       "④ would have come"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주절(looked)과 같은 시점의 반대 가정이므로 'as if 가정법 과거' ② came이 옳습니다."
   },
   {
     "id": "simson_u05_22",
@@ -1488,8 +1488,8 @@
       "③ Has he",
       "④ If he has"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주절이 가정법 과거완료(might have been injured)이므로 If 생략 도치인 ② Had he(← If he had not told)가 옳습니다."
   },
   {
     "id": "simson_u06_01",
@@ -1500,8 +1500,8 @@
       "① is used to eating",
       "② used to eat"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'Now'(지금)와 어울려 '~하는 데 익숙하다'를 뜻하는 ① is used to eating이 옳습니다. (used to V는 과거의 습관)"
   },
   {
     "id": "simson_u06_02",
@@ -1512,8 +1512,8 @@
       "① had not better",
       "② had better not"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "had better(~하는 편이 낫다)의 부정형은 'had better not + 동사원형'이므로 ② had better not이 옳습니다."
   },
   {
     "id": "simson_u06_03",
@@ -1524,8 +1524,8 @@
       "① attends",
       "② attend"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "제안·권고 동사(recommend) 뒤 that절에 당위('~해야 한다')가 오면 '(should) + 동사원형'을 쓰므로 ② attend가 옳습니다."
   },
   {
     "id": "simson_u06_04",
@@ -1536,8 +1536,8 @@
       "① must",
       "② can't"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "차가 도난당했으므로 운전해 데려다 주었을 리 없다는 과거의 강한 부정 추측 'can't have p.p.'인 ② can't가 옳습니다."
   },
   {
     "id": "simson_u06_05",
@@ -1548,8 +1548,8 @@
       "① take place",
       "② had taken place"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "여기서 insist는 당위('~해야 한다')가 아니라 이미 일어난 과거 사실('횡단보도에서 일어났었다')을 주장하는 것이므로 직설법 과거완료 ② had taken place가 옳습니다."
   },
   {
     "id": "simson_u06_06",
@@ -1560,8 +1560,8 @@
       "① maintains",
       "② maintain"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "이성적·당위 판단 형용사(essential) 뒤 that절에는 '(should) + 동사원형'을 쓰므로 ② maintain이 옳습니다."
   },
   {
     "id": "simson_u06_07",
@@ -1572,8 +1572,8 @@
       "① hang",
       "② hanging"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'may as well A as B'(B하느니 A하는 편이 낫다)에서 조동사 표현 뒤에는 동사원형 ① hang이 와야 합니다."
   },
   {
     "id": "simson_u06_08",
@@ -1584,8 +1584,8 @@
       "① to stick to",
       "② sticking to"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'cannot help -ing'(~하지 않을 수 없다) 구문이므로 ② sticking to가 옳습니다."
   },
   {
     "id": "simson_u06_09",
@@ -1596,8 +1596,8 @@
       "① should",
       "② must"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "흠뻑 젖었으므로 일기예보를 확인했어야 했다(과거 후회)는 의미의 'should have p.p.'인 ① should가 옳습니다."
   },
   {
     "id": "simson_u06_10",
@@ -1608,8 +1608,8 @@
       "① not smoke",
       "② does not smoke"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "혈압이 높아서 담배를 피우지 말아야 한다고 주장(당위)하므로 'insist that S (should) not + 동사원형'인 ① not smoke가 옳습니다."
   },
   {
     "id": "simson_u06_11",
@@ -1622,8 +1622,8 @@
       "③ wouldn't leave",
       "④ not leave"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "요구 동사 demand 뒤 당위 that절의 부정형은 '(should) not + 동사원형'이므로 ④ not leave가 옳습니다."
   },
   {
     "id": "simson_u06_12",
@@ -1636,8 +1636,8 @@
       "③ using to",
       "④ is used to"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "이전되기 전에 옛 도서관을 지나곤 했다는 과거의 습관·상태를 나타내며 뒤에 동사원형(pass)이 오므로 ② used to가 옳습니다."
   },
   {
     "id": "simson_u06_13",
@@ -1650,8 +1650,8 @@
       "③ lying",
       "④ to be lying"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'would rather + 동사원형'(~하는 편이 낫다)이며 '눕다'는 자동사 ① lie입니다. (lay는 타동사 '놓다')"
   },
   {
     "id": "simson_u06_14",
@@ -1664,8 +1664,8 @@
       "③ was examined",
       "④ to be examined"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "당위 형용사 necessary 뒤 that절에는 '(should) + 동사원형'이 오며 언어가 '검토되어야 한다'(수동)이므로 ① be examined가 옳습니다."
   },
   {
     "id": "simson_u06_15",
@@ -1678,8 +1678,8 @@
       "③ will have trained",
       "④ cannot have trained"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "지쳐 있으므로 대회 전날 그렇게 무리하게 훈련하지 말았어야 했다(과거 후회)는 뜻의 ② should not have trained가 옳습니다."
   },
   {
     "id": "simson_u06_16",
@@ -1692,8 +1692,8 @@
       "③ must have happened",
       "④ should have happened"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "최근 태도의 급격한 변화를 보면 과거에 무슨 일이 일어났음에 틀림없다는 강한 추측 ③ must have happened가 옳습니다."
   },
   {
     "id": "simson_u06_17",
@@ -1706,8 +1706,8 @@
       "③ would not be",
       "④ will not be"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "최근 몇 년간 충분히 급여를 받지 못했을지도 모른다(과거~현재 약한 추측 + 수동)는 의미이므로 ① may not have been이 옳습니다."
   },
   {
     "id": "simson_u07_01",
@@ -1718,8 +1718,8 @@
       "① my",
       "② me"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "동명사(opening)의 의미상 주어는 소유격 ① my를 쓰는 것이 문법 원칙입니다. (현대 구어에서는 목적격도 쓰이나 공무원 문법에서는 소유격을 정답으로 봅니다.)"
   },
   {
     "id": "simson_u07_02",
@@ -1730,8 +1730,8 @@
       "① cutting",
       "② being cut"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "need/want/require 뒤에는 능동형 동명사(V-ing)가 수동(to be p.p.)의 의미를 나타내므로 ① cutting이 옳습니다."
   },
   {
     "id": "simson_u07_03",
@@ -1742,8 +1742,8 @@
       "① Walking",
       "② Walked"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "주절 주어 I가 거리를 걷고 있는 능동 분사구문이므로 현재분사 ① Walking이 옳습니다."
   },
   {
     "id": "simson_u07_04",
@@ -1754,8 +1754,8 @@
       "① for",
       "② of"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "사람의 성격을 나타내는 형용사(kind) 뒤 to부정사의 의미상 주어는 전치사 ② of를 씁니다."
   },
   {
     "id": "simson_u07_05",
@@ -1766,8 +1766,8 @@
       "① terrifying",
       "② terrified"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "용이 마을 사람들에게 공포를 주는(능동) 광경이므로 현재분사 ① terrifying이 옳습니다."
   },
   {
     "id": "simson_u07_06",
@@ -1778,8 +1778,8 @@
       "① considering",
       "② considered"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'be worth -ing'(~할 가치가 있다) 관용 표현으로 능동형 동명사가 수동 의미를 가지므로 ① considering이 옳습니다."
   },
   {
     "id": "simson_u07_07",
@@ -1790,8 +1790,8 @@
       "① to meet",
       "② meeting"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "3년 전 런던에서 만났던(과거) 일을 기억한다는 의미이므로 'remember -ing'인 ② meeting이 옳습니다."
   },
   {
     "id": "simson_u07_08",
@@ -1802,8 +1802,8 @@
       "① to help",
       "② helping"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "전치사 without의 목적어 자리에는 동명사 ② helping이 와야 합니다."
   },
   {
     "id": "simson_u07_09",
@@ -1814,8 +1814,8 @@
       "① receive",
       "② receiving"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'look forward to -ing'(~을 고대하다)에서 to는 전치사이므로 동명사 ② receiving이 옳습니다."
   },
   {
     "id": "simson_u07_10",
@@ -1826,8 +1826,8 @@
       "① Asking",
       "② Asked"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주절 주어 Gandhi가 동료 승객에 의해 질문을 '받은'(수동, by a fellow passenger) 것이므로 과거분사 ② Asked가 옳습니다."
   },
   {
     "id": "simson_u07_11",
@@ -1838,8 +1838,8 @@
       "① try",
       "② tried"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "지각동사 watch + 목적어(a man) + 능동 목적격보어 자리이므로 동사원형 ① try가 옳습니다."
   },
   {
     "id": "simson_u07_12",
@@ -1850,8 +1850,8 @@
       "① sealing",
       "② sealed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "부대상황 'with + 목적어(all the windows) + 분사'에서 창문이 '닫힌/밀봉된' 수동 관계이므로 과거분사 ② sealed가 옳습니다."
   },
   {
     "id": "simson_u07_13",
@@ -1862,8 +1862,8 @@
       "① arriving",
       "② arrived"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'Upon -ing'(~하자마자) 구문으로 전치사 Upon 뒤에 능동 동명사 ① arriving이 옳습니다."
   },
   {
     "id": "simson_u07_14",
@@ -1874,8 +1874,8 @@
       "① use",
       "② using"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'be/get accustomed to -ing'(~에 익숙해지다)에서 to는 전치사이므로 동명사 ② using이 옳습니다."
   },
   {
     "id": "simson_u07_15",
@@ -1886,8 +1886,8 @@
       "① to hope",
       "② hoping"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'It is no use -ing'(~해도 소용없다) 관용 표현이므로 ② hoping이 옳습니다."
   },
   {
     "id": "simson_u07_16",
@@ -1898,8 +1898,8 @@
       "① disturb",
       "② be disturbed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "네가 방해를 '받지 않을' 가능성이 높은 곳(수동)이라는 의미이므로 ② be disturbed가 옳습니다."
   },
   {
     "id": "simson_u07_17",
@@ -1910,8 +1910,8 @@
       "① threatening",
       "② being threatened"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤에 목적어(officials)가 있으므로 민원인이 공무원을 위협하는 것(능동)을 뜻하는 ① threatening이 옳습니다."
   },
   {
     "id": "simson_u07_18",
@@ -1922,8 +1922,8 @@
       "① Convincing",
       "② Convinced"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'be convinced that ~'(~을 확신하다)에서 분사구문으로 축약된 과거분사 ② Convinced가 옳습니다."
   },
   {
     "id": "simson_u07_19",
@@ -1934,8 +1934,8 @@
       "① to put",
       "② putting"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "오늘 밤 떠나기 전에 앞으로 해야 할 일(미래)을 잊지 말라는 뜻이므로 'forget to V'인 ① to put이 옳습니다."
   },
   {
     "id": "simson_u07_20",
@@ -1946,8 +1946,8 @@
       "① discussing",
       "② discussed"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "회의에서 '논의된' 바와 같이(As it was discussed → As discussed) 수동 분사구문이므로 ② discussed가 옳습니다."
   },
   {
     "id": "simson_u07_21",
@@ -1958,8 +1958,8 @@
       "① to find",
       "② finding"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "enjoy는 동명사만을 목적어로 취하는 동사이므로 ② finding이 옳습니다."
   },
   {
     "id": "simson_u07_22",
@@ -1970,8 +1970,8 @@
       "① producing",
       "② produced"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤에 목적어(ordinary people)가 있는 능동 분사구문('평범한 사람들을 만들어내면서')이므로 ① producing이 옳습니다."
   },
   {
     "id": "simson_u07_23",
@@ -1982,8 +1982,8 @@
       "① watching",
       "② watched"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "수백만 명의 사람들이 TV로 콘서트(목적어)를 '시청하고 있는' 능동 관계이므로 ① watching이 옳습니다."
   },
   {
     "id": "simson_u07_24",
@@ -1996,8 +1996,8 @@
       "③ is calling",
       "④ is called"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "문장의 본동사(combines)가 이미 있으므로 분사가 필요하며, 제품이 스마트워치라고 '불리는' 수동 관계이므로 ② called가 옳습니다."
   },
   {
     "id": "simson_u07_25",
@@ -2010,8 +2010,8 @@
       "③ have contributed to",
       "④ have been contributed to"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "과거 마야 문명 붕괴에 기여했던 것처럼 현재 보인다(주절보다 앞선 시제 = 완료부정사)는 의미이며 뒤에 목적어(the collapse)가 있으므로 능동 완료부정사 ③ have contributed to가 옳습니다."
   },
   {
     "id": "simson_u08_01",
@@ -2022,8 +2022,8 @@
       "① expense",
       "② expensive"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'both A and B' 병렬 구조에서 big(형용사)과 대등한 형용사 ② expensive가 옳습니다."
   },
   {
     "id": "simson_u08_02",
@@ -2034,8 +2034,8 @@
       "① Who",
       "② Whoever"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "문맥상 '그녀를 본 사람은 누구나'(Anyone who)라는 뜻으로 주절의 주어 역할을 하는 복합관계대명사 ② Whoever가 옳습니다."
   },
   {
     "id": "simson_u08_03",
@@ -2046,8 +2046,8 @@
       "① how",
       "② what"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤에 형용사 delicious가 바로 이어지므로 'how + 형용사/부사 + 주어 + 동사' 어순의 ① how가 옳습니다. (what은 명사 수반)"
   },
   {
     "id": "simson_u08_04",
@@ -2058,8 +2058,8 @@
       "① which",
       "② where"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "뒤 절(I grew up)이 완전한 1형식 절이므로 선행사 The town을 수식하는 관계부사 ② where가 옳습니다."
   },
   {
     "id": "simson_u08_05",
@@ -2070,8 +2070,8 @@
       "① whoever",
       "② whomever"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "전치사 to의 목적어인 명사절 안에서 asks의 주어(주격) 역할을 해야 하므로 ① whoever가 옳습니다."
   },
   {
     "id": "simson_u08_06",
@@ -2082,8 +2082,8 @@
       "① that",
       "② what"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "선행사(the girl and the cat)가 있으므로 선행사를 포함하는 what은 불가하며, 사람+동물 선행사에는 관계대명사 ① that이 옳습니다."
   },
   {
     "id": "simson_u08_07",
@@ -2094,8 +2094,8 @@
       "① while",
       "② for"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤에 주어+동사(he was doing ~)의 절이 오므로 접속사 ① while이 옳습니다. (for는 전치사 또는 등위접속사 '왜냐하면')"
   },
   {
     "id": "simson_u08_08",
@@ -2106,8 +2106,8 @@
       "① to listen",
       "② listening"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "and 병렬 구조에서 collecting(동명사)과 형태를 맞춘 ② listening이 옳습니다."
   },
   {
     "id": "simson_u08_09",
@@ -2118,8 +2118,8 @@
       "① that",
       "② what"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤 절(Cleopatra was really quite intelligent)이 완전한 절이므로 명사절 접속사 ① that이 옳습니다."
   },
   {
     "id": "simson_u08_10",
@@ -2130,8 +2130,8 @@
       "① which",
       "② where"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "live가 자동사로 뒤 절(I used to live)이 완전하므로 관계부사 ② where(= in which)가 옳습니다."
   },
   {
     "id": "simson_u08_11",
@@ -2142,8 +2142,8 @@
       "① which",
       "② what"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "선행사가 없고 뒤 절에 brought의 목적어가 빠져 있으므로 선행사를 포함한 관계대명사 ② what이 옳습니다."
   },
   {
     "id": "simson_u08_12",
@@ -2154,8 +2154,8 @@
       "① which",
       "② where"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤 절에 타동사 recommended의 목적어가 빠져 있으므로 목적격 관계대명사 ① which가 옳습니다."
   },
   {
     "id": "simson_u08_13",
@@ -2166,8 +2166,8 @@
       "① that",
       "② which"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "콤마(,) 뒤 계속적 용법의 관계대명사로 that은 쓸 수 없으므로 ② which가 옳습니다."
   },
   {
     "id": "simson_u08_14",
@@ -2178,8 +2178,8 @@
       "① if",
       "② whether"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "전치사(about)의 목적어 자리에는 명사절 접속사 if를 쓸 수 없으므로 ② whether가 옳습니다."
   },
   {
     "id": "simson_u08_15",
@@ -2190,8 +2190,8 @@
       "① which",
       "② what"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "선행사(the car)가 있으므로 관계대명사 ① which가 옳습니다. (what은 선행사 불가)"
   },
   {
     "id": "simson_u08_16",
@@ -2202,8 +2202,8 @@
       "① so",
       "② too"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'too + 형용사 + to V'(너무 ~해서 ...할 수 없다) 구문이므로 ② too가 옳습니다."
   },
   {
     "id": "simson_u08_17",
@@ -2214,8 +2214,8 @@
       "① how",
       "② what"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "뒤에 전치사 like의 목적어가 빠져 있으므로 'what ~ look like'(어떻게 생겼는지)의 ② what이 옳습니다."
   },
   {
     "id": "simson_u08_18",
@@ -2226,8 +2226,8 @@
       "① who",
       "② which"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "선행사 tourists(사람)를 받는 주격 관계대명사 ① who가 옳습니다."
   },
   {
     "id": "simson_u08_19",
@@ -2238,8 +2238,8 @@
       "① how",
       "② however"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'아무리 지칠지라도'(No matter how weary you may be)라는 양보 부사절을 이끄는 복합관계부사 ② however가 옳습니다."
   },
   {
     "id": "simson_u08_20",
@@ -2250,8 +2250,8 @@
       "① so",
       "② such"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'so + 형용사 + a(n) + 명사 + that' 어순이므로 ① so가 옳습니다. (such는 such a firm decision)"
   },
   {
     "id": "simson_u08_21",
@@ -2262,8 +2262,8 @@
       "① the store had",
       "② did the store have"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "간접의문문은 '의문사 + 주어 + 동사'의 평서문 어순을 따르므로 ① the store had가 옳습니다."
   },
   {
     "id": "simson_u08_22",
@@ -2274,8 +2274,8 @@
       "① in which",
       "② for which"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "선행사 a small restaurant 안에서(in the restaurant) 식사를 할 수 있다는 뜻이므로 ① in which가 옳습니다."
   },
   {
     "id": "simson_u08_23",
@@ -2286,8 +2286,8 @@
       "① because",
       "② because of"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "뒤에 'the mental skills (that) it helps us develop'의 명사구가 오므로 전치사 ② because of가 옳습니다."
   },
   {
     "id": "simson_u08_24",
@@ -2298,8 +2298,8 @@
       "① who",
       "② whom"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'I thought'는 삽입절이며 뒤에 동사 was의 주어가 빠져 있으므로 주격 관계대명사 ① who가 옳습니다."
   },
   {
     "id": "simson_u08_25",
@@ -2310,8 +2310,8 @@
       "① them",
       "② which"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "등위접속사 and가 이미 절을 연결하고 있으므로 관계대명사가 아닌 일반 대명사 ① them이 옳습니다."
   },
   {
     "id": "simson_u08_26",
@@ -2322,8 +2322,8 @@
       "① be",
       "② is"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'lest + S + (should) + 동사원형'(~하지 않도록) 구문이므로 동사원형 ① be가 옳습니다."
   },
   {
     "id": "simson_u08_27",
@@ -2334,8 +2334,8 @@
       "① however",
       "② whatever"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "뒤 절에 타동사 liked의 목적어가 빠져 있으므로 명사절 목적어 역할의 복합관계대명사 ② whatever가 옳습니다."
   },
   {
     "id": "simson_u08_28",
@@ -2346,8 +2346,8 @@
       "① learn",
       "② learning"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "조동사 can에 이어지는 'watch ~ and learn' 병렬 구조이므로 동사원형 ① learn이 옳습니다."
   },
   {
     "id": "simson_u08_29",
@@ -2358,8 +2358,8 @@
       "① to be",
       "② being"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'between A and B' 병렬 구조에서 going(동명사)과 대등한 동명사 ② being이 옳습니다."
   },
   {
     "id": "simson_u08_30",
@@ -2370,8 +2370,8 @@
       "① that",
       "② what"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "선행사가 없고 'the website said'(삽입) 뒤 동사 were의 주어가 빠져 있으므로 선행사 포함 관계대명사 ② what이 옳습니다."
   },
   {
     "id": "simson_u08_31",
@@ -2382,8 +2382,8 @@
       "① Everyone believes",
       "② When everyone believes"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "뒤에 주절(we can improve our lives)이 콤마로 이어지므로 두 절을 연결하는 종속접속사 When이 포함된 ② When everyone believes가 옳습니다."
   },
   {
     "id": "simson_u08_32",
@@ -2394,8 +2394,8 @@
       "① that",
       "② what"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "선행사(tiny cellular factories ~ called mitochondria)가 존재하고 뒤 절에 주어가 없으므로 주격 관계대명사 ① that이 옳습니다."
   },
   {
     "id": "simson_u08_33",
@@ -2408,8 +2408,8 @@
       "③ whoever",
       "④ whomever"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "사람 선행사 a person을 수식하고 뒤 절의 주어 역할을 하는 주격 관계대명사 ① who가 옳습니다."
   },
   {
     "id": "simson_u08_34",
@@ -2422,8 +2422,8 @@
       "③ whose",
       "④ whoever"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "선행사 a friend와 뒤 명사 mother가 소유 관계('그의 어머니')이므로 소유격 관계대명사 ③ whose가 옳습니다."
   },
   {
     "id": "simson_u08_35",
@@ -2436,8 +2436,8 @@
       "③ What",
       "④ Who"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "완전한 절(she is the best English teacher)을 이끌어 문장의 주어(명사절) 역할을 하는 접속사 ② That이 옳습니다."
   },
   {
     "id": "simson_u08_36",
@@ -2450,8 +2450,8 @@
       "③ what they are like",
       "④ what are they like"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "간접의문문 어순(의문사+주어+동사)이며 전치사 like의 목적어가 필요하므로 ③ what they are like가 옳습니다."
   },
   {
     "id": "simson_u08_37",
@@ -2464,8 +2464,8 @@
       "③ which",
       "④ whom"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "접속사 없이 콤마(,)로 두 절이 연결되므로 계속적 용법의 관계대명사가 필요하며 선행사가 사물(several concerts)이므로 ③ which가 옳습니다."
   },
   {
     "id": "simson_u08_38",
@@ -2478,8 +2478,8 @@
       "③ in which",
       "④ what"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "뒤 절(the four-day workweek legislation was passed)이 완전한 절이며 앞의 The news와 동격이므로 동격 접속사 ② that이 옳습니다."
   },
   {
     "id": "simson_u08_39",
@@ -2492,8 +2492,8 @@
       "③ where",
       "④ for which"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "콤마(,) 뒤 계속적 용법으로 앞 절 전체를 선행사로 받으며 뒤 동사 contributed의 주어 역할을 하는 ① which가 옳습니다."
   },
   {
     "id": "simson_u08_40",
@@ -2506,8 +2506,8 @@
       "③ about which",
       "④ in which"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "선행사 the small room 안에서(in the room) 교과서가 보관된다는 완전한 절이 이어지므로 '전치사 + 관계대명사' ④ in which(= where)가 옳습니다."
   },
   {
     "id": "simson_u09_01",
@@ -2518,8 +2518,8 @@
       "① alike",
       "② like"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "alike는 보어 자리에 단독으로 쓰는 서술적 형용사이고, like는 뒤에 목적어(명사)를 필요로 하는 전치사입니다. 따라서 ① alike가 옳습니다."
   },
   {
     "id": "simson_u09_02",
@@ -2530,8 +2530,8 @@
       "① alive",
       "② live"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "명사(tiger) 앞에서 수식하는 한정적 용법에는 ② live를 씁니다. (alive는 보어 자리의 서술적 용법만 가능)"
   },
   {
     "id": "simson_u09_03",
@@ -2542,8 +2542,8 @@
       "① clean",
       "② cleanly"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "be동사(were)의 주격보어 자리이므로 'as + 형용사 원급 + as'의 ① clean이 옳습니다."
   },
   {
     "id": "simson_u09_04",
@@ -2554,8 +2554,8 @@
       "① most",
       "② almost"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "형용사 all을 수식하는 부사 자리이므로 ② almost('거의 모든')가 옳습니다. (most는 대명사/한정사)"
   },
   {
     "id": "simson_u09_05",
@@ -2566,8 +2566,8 @@
       "① happy",
       "② happily"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "5형식 동사 made의 목적격보어 자리에는 형용사 ① happy가 와야 합니다."
   },
   {
     "id": "simson_u09_06",
@@ -2578,8 +2578,8 @@
       "① complete",
       "② completely"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "동사구(has used up)를 수식하는 자리이므로 부사 ② completely가 옳습니다."
   },
   {
     "id": "simson_u09_07",
@@ -2590,8 +2590,8 @@
       "① few",
       "② little"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "power는 불가산명사이므로 불가산명사를 수식하는 ② little이 옳습니다. (few는 복수 가산명사 수식)"
   },
   {
     "id": "simson_u09_08",
@@ -2602,8 +2602,8 @@
       "① perfect",
       "② perfectly"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "동사 worked를 수식하는 자리이므로 부사 ② perfectly가 옳습니다."
   },
   {
     "id": "simson_u09_09",
@@ -2614,8 +2614,8 @@
       "① too",
       "② either"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "부정문(hasn't)에서 '~도 역시 아니다'를 나타낼 때는 too가 아니라 ② either를 씁니다."
   },
   {
     "id": "simson_u09_10",
@@ -2626,8 +2626,8 @@
       "① hard",
       "② hardly"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'열심히 공부하다'라는 뜻의 부사는 ① hard입니다. (hardly는 '거의 ~않다')"
   },
   {
     "id": "simson_u09_11",
@@ -2638,8 +2638,8 @@
       "① number",
       "② amount"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "불가산명사 water의 양을 나타내므로 ② amount가 옳습니다. (number는 복수 가산명사)"
   },
   {
     "id": "simson_u09_12",
@@ -2650,8 +2650,8 @@
       "① anything fascinating",
       "② fascinating anything"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "-thing으로 끝나는 부정대명사는 형용사가 뒤에서 후치 수식하므로 ① anything fascinating이 옳습니다."
   },
   {
     "id": "simson_u09_13",
@@ -2662,8 +2662,8 @@
       "① neat",
       "② neatly"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "5형식 keep + 목적어(our rooms) + 목적격보어 자리에는 형용사 ① neat가 와야 합니다."
   },
   {
     "id": "simson_u09_14",
@@ -2674,8 +2674,8 @@
       "① full of",
       "② fully of"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "앞의 명사 some red meat를 수식하는 형용사구 '(which was) full of medicine'이므로 ① full of가 옳습니다."
   },
   {
     "id": "simson_u09_15",
@@ -2686,8 +2686,8 @@
       "① open",
       "② openly"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "2형식 동사 remain의 주격보어 자리에는 형용사 ① open이 와야 합니다."
   },
   {
     "id": "simson_u09_16",
@@ -2698,8 +2698,8 @@
       "① high",
       "② highly"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "형용사 challenging을 수식하는 부사('매우, 대단히') 자리이므로 ② highly가 옳습니다."
   },
   {
     "id": "simson_u09_17",
@@ -2710,8 +2710,8 @@
       "① Many a flower",
       "② Many flowers"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "동사가 단수(blooms)이므로 단수 취급하는 ① Many a flower('많은 꽃들')가 옳습니다."
   },
   {
     "id": "simson_u09_18",
@@ -2722,8 +2722,8 @@
       "① a lot of",
       "② a great number of"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "money는 불가산명사이므로 가산·불가산 모두 수식하는 ① a lot of가 옳습니다. (a great number of는 복수 가산명사만 수식)"
   },
   {
     "id": "simson_u09_19",
@@ -2734,8 +2734,8 @@
       "① very",
       "② much"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "비교급(more powerful)을 강조하는 부사는 ② much입니다. (very는 원급 강조)"
   },
   {
     "id": "simson_u09_20",
@@ -2746,8 +2746,8 @@
       "① a number of",
       "② an amount of"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "뒤에 복수 가산명사 liters가 오므로 복수 가산명사를 수식하는 ① a number of가 옳습니다."
   },
   {
     "id": "simson_u09_21",
@@ -2758,8 +2758,8 @@
       "① enough brave",
       "② brave enough"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "부사 enough는 형용사·부사 뒤에서 후치 수식하므로 '형용사 + enough' 어순인 ② brave enough가 옳습니다."
   },
   {
     "id": "simson_u09_22",
@@ -2770,8 +2770,8 @@
       "① cost",
       "② costly"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "and로 harmful(형용사)과 병렬되어 명사 emissions를 수식하므로 형용사 ② costly('비용이 많이 드는/막대한 손실을 주는')가 옳습니다."
   },
   {
     "id": "simson_u09_23",
@@ -2782,8 +2782,8 @@
       "① enough large",
       "② large enough"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "부사 enough는 형용사 뒤에서 수식하므로 ② large enough가 옳습니다."
   },
   {
     "id": "simson_u09_24",
@@ -2796,8 +2796,8 @@
       "③ write them down",
       "④ write down them"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "'타동사 + 부사'(write down) 이어동사에서 목적어가 대명사일 때는 반드시 가운데 위치하며, 앞의 복수 명사 your goals를 받으므로 ③ write them down이 옳습니다."
   },
   {
     "id": "simson_u09_25",
@@ -2810,8 +2810,8 @@
       "③ all",
       "④ another"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "소유격(The musician's) 뒤에 와서 복수명사 albums를 수식할 수 있는 것은 ① many입니다. (all은 소유격 앞, much는 불가산, another는 단수)"
   },
   {
     "id": "simson_u10_01",
@@ -2822,8 +2822,8 @@
       "① by",
       "② till"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "stay(머무르다)는 계속 동작이므로 '~까지 계속'을 뜻하는 ② till이 옳습니다. (by는 완료 기한)"
   },
   {
     "id": "simson_u10_02",
@@ -2834,8 +2834,8 @@
       "① for",
       "② during"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "특정 기간을 나타내는 명사(the night) 앞에는 전치사 ② during을 씁니다. (for는 숫자+단위 기간)"
   },
   {
     "id": "simson_u10_03",
@@ -2846,8 +2846,8 @@
       "① one",
       "② it"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "잃어버린 바로 그 폰(it)이 아니라 같은 종류의 불특정한 새 폰 하나를 산다는 의미이므로 부정대명사 ① one이 옳습니다."
   },
   {
     "id": "simson_u10_04",
@@ -2858,8 +2858,8 @@
       "① its",
       "② their"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "단수 명사 France(또는 Paris)의 소유격이므로 ① its가 옳습니다."
   },
   {
     "id": "simson_u10_05",
@@ -2870,8 +2870,8 @@
       "① for",
       "② during"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "구체적인 숫자 기간(5 years) 앞에는 전치사 ① for를 씁니다."
   },
   {
     "id": "simson_u10_06",
@@ -2882,8 +2882,8 @@
       "① the other",
       "② the others"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "학급 전체 학생 중 일부(Some)를 제외한 나머지 여러 명을 가리키므로 복수 ② the others가 옳습니다."
   },
   {
     "id": "simson_u10_07",
@@ -2894,8 +2894,8 @@
       "① you",
       "② yourself"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주어(You)와 목적어가 동일인이므로 재귀대명사 ② yourself가 옳습니다."
   },
   {
     "id": "simson_u10_08",
@@ -2906,8 +2906,8 @@
       "① anyone",
       "② those"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "관계절의 동사가 복수(are)이므로 복수 선행사 ② those('~하는 사람들')가 옳습니다. (anyone은 단수)"
   },
   {
     "id": "simson_u10_09",
@@ -2918,8 +2918,8 @@
       "① that",
       "② those"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "앞에 나온 복수 명사 achievements의 반복을 피하는 지시대명사는 ② those입니다. (단수는 that)"
   },
   {
     "id": "simson_u10_10",
@@ -2930,8 +2930,8 @@
       "① it",
       "② them"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "앞의 복수 명사 chimpanzees를 받으므로 복수 대명사 ② them이 옳습니다."
   },
   {
     "id": "simson_u10_11",
@@ -2942,8 +2942,8 @@
       "① Each",
       "② Every"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "of 앞에 대명사로 단독 쓰일 수 있는 것은 ① Each입니다. (Every는 형용사로만 쓰여 Every of 불가)"
   },
   {
     "id": "simson_u10_12",
@@ -2954,8 +2954,8 @@
       "① interest",
       "② interesting"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'of + 추상명사'(= 형용사, of great interest = very interesting) 구문이므로 명사 ① interest가 옳습니다."
   },
   {
     "id": "simson_u10_13",
@@ -2966,8 +2966,8 @@
       "① the other",
       "② the others"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "4편 시리즈 중 1편(One)을 제외한 나머지 3편(복수)을 가리키므로 ② the others가 옳습니다."
   },
   {
     "id": "simson_u10_14",
@@ -2978,8 +2978,8 @@
       "① the wealth",
       "② the wealthy"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'the + 형용사'가 '~한 사람들'(복수)을 뜻하므로 부유한 사람들을 의미하는 ② the wealthy가 옳습니다."
   },
   {
     "id": "simson_u10_15",
@@ -2990,8 +2990,8 @@
       "① other",
       "② the other"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "둘(two books) 중 하나는 One, 나머지 정해진 하나는 ② the other입니다."
   },
   {
     "id": "simson_u10_16",
@@ -3002,8 +3002,8 @@
       "① each",
       "② every"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'~마다'(3개월마다)라는 주기를 나타낼 때는 'every + 기수 + 복수명사'를 쓰므로 ② every가 옳습니다."
   },
   {
     "id": "simson_u10_17",
@@ -3014,8 +3014,8 @@
       "① its",
       "② their"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "시간과 기술을 기부하는 주체가 복수 명사 volunteers이므로 ② their가 옳습니다."
   },
   {
     "id": "simson_u10_18",
@@ -3026,8 +3026,8 @@
       "① them",
       "② themselves"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "주어(Students)와 목적어가 동일 대상이므로 재귀대명사 ② themselves가 옳습니다."
   },
   {
     "id": "simson_u10_19",
@@ -3038,8 +3038,8 @@
       "① they",
       "② theirs"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "동사가 단수(was selected)이고 문맥상 '그들의 출품작(their entry)'을 가리키므로 소유대명사 ② theirs가 옳습니다."
   },
   {
     "id": "simson_u10_20",
@@ -3050,8 +3050,8 @@
       "① It",
       "② They"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "앞 문장 전체(또는 단수 동명사구 Answering this question ~)를 가리키므로 단수 대명사 ① It이 옳습니다."
   },
   {
     "id": "simson_u10_21",
@@ -3064,8 +3064,8 @@
       "③ them",
       "④ themselves"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "부정사 to assist의 의미상 주어는 her sisters이고 목적어는 주절 주어 She이므로 서로 다른 대상이어서 일반 목적격 ① her가 옳습니다."
   },
   {
     "id": "simson_u10_22",
@@ -3078,8 +3078,8 @@
       "③ the sick and wounding",
       "④ the sick and wounded"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "'the + 형용사/과거분사'로 '아픈 사람들과 부상당한 사람들'을 뜻하므로 ④ the sick and wounded가 옳습니다."
   },
   {
     "id": "simson_u10_23",
@@ -3092,8 +3092,8 @@
       "③ every",
       "④ much"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'such + a(n) + 형용사 + 명사 + that' 어순이므로 ② such가 옳습니다. (so는 so strong a country accent)"
   },
   {
     "id": "simson_u10_24",
@@ -3106,8 +3106,8 @@
       "③ himself",
       "④ themselves"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "부정사 to send의 의미상 주어는 the students이고 목적어는 Mr. Shimson이므로 서로 다른 대상이어서 일반 목적격 ① him이 옳습니다."
   },
   {
     "id": "simson_u10_25",
@@ -3120,8 +3120,8 @@
       "③ that",
       "④ those"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "비교 구문에서 앞의 단수 명사 The illiteracy rate를 대신 받는 지시대명사는 ③ that입니다."
   },
   {
     "id": "simson_u11_01",
@@ -3132,8 +3132,8 @@
       "① me",
       "② mine"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "비교 대상은 '그녀의 필체(Her handwriting)'와 '나의 필체(my handwriting = mine)'이므로 소유대명사 ② mine이 옳습니다."
   },
   {
     "id": "simson_u11_02",
@@ -3144,8 +3144,8 @@
       "① do",
       "② don't"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "no more than 자체가 부정 의미('너와 마찬가지로 모른다')이므로 뒤에 긍정 대동사 ① do를 씁니다."
   },
   {
     "id": "simson_u11_03",
@@ -3156,8 +3156,8 @@
       "① this door may be",
       "② may this door be"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "At certain times(특정 시간에는)는 부정어구가 아니므로 도치하지 않고 평서문 어순 ① this door may be를 씁니다."
   },
   {
     "id": "simson_u11_04",
@@ -3168,8 +3168,8 @@
       "① It",
       "② There"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'It takes + 시간 + to V'(~하는 데 시간이 걸리다) 구문의 비인칭/가주어 ① It이 옳습니다."
   },
   {
     "id": "simson_u11_05",
@@ -3180,8 +3180,8 @@
       "① we lost",
       "② did we lose"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "부정어구 Not only가 문두에 오면 주어와 동사가 도치되므로 ② did we lose가 옳습니다."
   },
   {
     "id": "simson_u11_06",
@@ -3192,8 +3192,8 @@
       "① It",
       "② There"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "진주어 to read regularly를 받는 가주어 ① It이 옳습니다."
   },
   {
     "id": "simson_u11_07",
@@ -3204,8 +3204,8 @@
       "① she had met",
       "② had she met"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "준부정어 Hardly가 문두에 오면 도치되므로 ② had she met이 옳습니다."
   },
   {
     "id": "simson_u11_08",
@@ -3216,8 +3216,8 @@
       "① we thought",
       "② did we think"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "준부정어 Little이 문두에 오면 도치되므로 ② did we think가 옳습니다."
   },
   {
     "id": "simson_u11_09",
@@ -3228,8 +3228,8 @@
       "① she advocated",
       "② did she advocate"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'So + 부사/형용사'가 강조되어 문두로 나가면 주어와 동사가 도치되므로 ② did she advocate가 옳습니다."
   },
   {
     "id": "simson_u11_10",
@@ -3240,8 +3240,8 @@
       "① a customer's money can",
       "② can a customer's money"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "부정어구 Under no circumstances가 문두에 오면 도치되므로 조동사가 주어 앞에 오는 ② can a customer's money가 옳습니다."
   },
   {
     "id": "simson_u11_11",
@@ -3252,8 +3252,8 @@
       "① was an old man",
       "② an old man was"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "장소 부사구(On the northern part of the park)가 문두에 오고 주어가 명사(an old man)이며 수식어구가 길 때 도치되므로 ① was an old man이 옳습니다."
   },
   {
     "id": "simson_u11_12",
@@ -3264,8 +3264,8 @@
       "① provider",
       "② providers"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "'비교급 + than any other + 단수명사'(다른 어떤 ~보다 더 ...) 구문이므로 단수 명사 ① provider가 옳습니다."
   },
   {
     "id": "simson_u11_13",
@@ -3276,8 +3276,8 @@
       "① finding increasingly",
       "② finding it increasingly"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "5형식 find의 진목적어(to stay ahead)를 대신하는 가목적어 it이 반드시 필요하므로 ② finding it increasingly가 옳습니다."
   },
   {
     "id": "simson_u11_14",
@@ -3288,8 +3288,8 @@
       "① weren't they",
       "② didn't they"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 1,
+    "explanation": "앞 절 동사가 be동사(were featured) 긍정문이므로 부가의문문은 ① weren't they가 옳습니다."
   },
   {
     "id": "simson_u11_15",
@@ -3300,8 +3300,8 @@
       "① more productive",
       "② the more productive"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "'The + 비교급 ~, the + 비교급 ...'(~할수록 더 ...하다) 구문이므로 정관사 the가 붙은 ② the more productive가 옳습니다."
   },
   {
     "id": "simson_u11_16",
@@ -3314,8 +3314,8 @@
       "③ neither",
       "④ and neither"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "앞 절이 부정문(didn't like)이고 콤마 뒤에 접속사가 필요하므로 '~도 역시 아니다'의 ④ and neither가 옳습니다."
   },
   {
     "id": "simson_u11_17",
@@ -3328,8 +3328,8 @@
       "③ very preferable to",
       "④ much preferable to"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "라틴 비교급 preferable은 than 대신 전치사 to를 쓰며, 비교급 강조는 very가 아니라 much이므로 ④ much preferable to가 옳습니다."
   },
   {
     "id": "simson_u11_18",
@@ -3342,8 +3342,8 @@
       "③ the less likely",
       "④ the least likely"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "'The + 비교급 ~, the + 비교급 ...' 구문이므로 ③ the less likely가 옳습니다."
   },
   {
     "id": "simson_u11_19",
@@ -3356,8 +3356,8 @@
       "③ as higher",
       "④ more higher"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "뒤에 than이 있으므로 비교급 ② higher가 옳습니다. (more higher는 이중 비교급으로 비문)"
   },
   {
     "id": "simson_u11_20",
@@ -3370,8 +3370,8 @@
       "③ and neither was I",
       "④ and neither I did"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "앞 절이 일반동사 과거 부정(didn't work)이므로 접속사 기능을 포함한 부정 도치 ② nor did I가 옳습니다."
   },
   {
     "id": "simson_u11_21",
@@ -3384,8 +3384,8 @@
       "③ discover",
       "④ discovered"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 3,
+    "explanation": "Only + 부사 도치로 조동사 did가 문두에 나왔으므로 본동사는 동사원형 ③ discover가 옳습니다."
   },
   {
     "id": "simson_u11_22",
@@ -3398,7 +3398,7 @@
       "③ made hard it",
       "④ made it hard"
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 4,
+    "explanation": "5형식 make + 가목적어 it + 목적격보어(hard) + 의미상주어(for workers) + 진목적어(to find ~) 어순이므로 ④ made it hard가 옳습니다."
   }
 ]
